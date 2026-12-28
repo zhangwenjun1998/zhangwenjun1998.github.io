@@ -5,5 +5,4 @@ permalink: /teaching/
 author_profile: true
 ---
 
-《系统与网络》   
-《计算机网络》
+2026年秋：系统与网络，72学时，法与经济学院2501、2502班
