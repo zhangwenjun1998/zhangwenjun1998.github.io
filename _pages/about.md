@@ -9,7 +9,7 @@ redirect_from:
 ---
 I am Wenjun Zhang, born in June 1998. I am currently an associate professor and master’s supervisor at the School of Information Engineering, Zhongnan University of Economics and Law. I received my Ph.D. degree from China University of Geosciences (CUG-Wuhan) in December 2025, supervised by Prof. [Liangxiao Jiang](https://grzy.cug.edu.cn/jlx/zh_CN/). Besides, I was a visiting scholar of Kyoto University from April 2025 to November 2025, supervised by Prof. [Hisashi Kashima]( https://scholar.google.com/citations?user=bkTB0t8AAAAJ&hl=en). My research mainly focuses on data mining and machine learning, with interests including crowdsourced learning, Bayesian learning, active learning, transfer learning, and class-imbalance learning. I have published over 30 papers in well-known international and domestic journals and conferences, including 9 first-author papers in CCF-A venues such as NeurIPS, ICML, IEEE TPAMI, SCIS, etc. I have also served as a reviewer/area chair/program committee member for more than 20 international journals and conferences, including TKDE, TNNLS, TKDD, TETCI, NeurIPS, ICML, ACL, AAAI, IJCAI, UAI, etc.
 
-我是张文钧，1998年6月生，目前在中南财经政法大学信息工程学院担任准聘副教授，硕士生导师。我于2025年12月获得中国地质大学（武汉）工学博士学位，导师是[蒋良孝](https://grzy.cug.edu.cn/jlx/zh_CN/)教授。博士期间曾受国家留学基金委资助赴日本京都大学联合培养，导师为[Hisashi Kashima]( https://scholar.google.com/citations?user=bkTB0t8AAAAJ&hl=en)教授。我主要从事数据挖掘与机器学习相关研究工作，研究方向包括众包学习、贝叶斯学习、主动学习、迁移学习、类不平衡学习等。目前发表国内外著名学术期刊和会议论文30余篇，其中一作CCF-A类论文9篇，包括NeurIPS，ICML，IEEE TPAMI，SCIS，中国科学：信息科学，计算机研究与发展等。长期担任TKDE、TNNLS、TETCI、TKDD、NeruIPS、ICML、ACL、AAAI、IJCAI、UAI等20余个国际期刊审稿人和会议AC或PC。
+我是张文钧，1998年6月生，目前在中南财经政法大学信息工程学院担任准聘副教授，硕士生导师。我于2025年12月获得中国地质大学（武汉）工学博士学位，导师是[蒋良孝](https://grzy.cug.edu.cn/jlx/zh_CN/)教授。博士期间曾受国家留学基金委资助赴日本京都大学联合培养，导师为[Hisashi Kashima]( https://scholar.google.com/citations?user=bkTB0t8AAAAJ&hl=en)教授。我主要从事数据挖掘与机器学习相关研究工作，研究方向包括众包学习、贝叶斯学习、主动学习、迁移学习、类不平衡学习等。目前发表国内外著名学术期刊和会议论文30余篇，其中一作CCF-A类论文9篇，包括NeurIPS，ICML，IEEE TPAMI，SCIS，中国科学：信息科学，计算机研究与发展等。长期担任TKDE、TNNLS、TETCI、TKDD、NeurIPS、ICML、ACL、AAAI、IJCAI、UAI等20余个国际期刊审稿人和会议AC或PC。
 
 **长期欢迎对机器学习、数据挖掘、模式识别等方向感兴趣的同学报考研究生。同时，课题组常年招收对科技创新感兴趣的本科生。请有意向同学将个人简历发送至wjzhang@zuel.edu.cn。比起成绩，我更重视态度和性格，愿与同道者一起捍卫小我或改变世界！**
 
@@ -17,6 +17,18 @@ I am Wenjun Zhang, born in June 1998. I am currently an associate professor and 
 
 News 最新动态
 ======
+
+✌️2026.12- Congratulations to my team of second-year undergraduate students on being shortlisted for the 2027 Undergraduate Innovation and Entrepreneurship Training Programme! Well done, team! 🎉    
+**我指导的二年级本科生团队（郭梓杰、管文瑞、黄逸宸、张立为）成功入选2027年大学生创新创业训练计划项目，恭喜！**
+
+✌️2026.12- Honoured to be elected as a committee member of the CAAI Specialised Committee on Causality and Uncertainty in Artificial Intelligence. I will do my best to contribute and serve the community!     
+**很荣幸入选CAAI因果与不确定性人工智能专委会的专委，我会做好服务工作。**
+
+✌️2026.11- Honoured to receive funding from the China Postdoctoral Science Foundation General Program! My second grant — onwards and upwards! 💪      
+**很荣幸获得中国博士后科学基金面上项目资助，第二个项目啦，加油！**
+
+✌️2026.10- I am honored to be invited to serve as an Area Chair for ICML 2027. I will do my best to contribute and serve the community!     
+**很荣幸被邀请为ICML 2027的区域主席，我会做好服务工作！**
 
 ✌️2026.09- My research team has rebranded as ZUEL-Miner! Wishing the team continued growth and an even brighter future!     
 **我的科研团队改旗易帜为ZUEL-Miner啦，希望它越来越壮大！**
