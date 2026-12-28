@@ -5,6 +5,9 @@ permalink: /fundings/
 author_profile: true
 ---
 
+China Postdoctoral Science Foundation General Program, Grant No. 2026M804168, 2026.11-2028.11, Ongoing, Manager  
+中国博士后科学基金面上项目，2026M804168，2026.11-2028.11，在研，主持
+
 National Natural Science Foundation of China (NSFC) Young Scientists Fund, Grant No. 62606184, 2027.1-2029.12, Ongoing, Manager  
 国家自然科学基金青年项目，62606184，2027.1-2029.12，在研，主持
 
