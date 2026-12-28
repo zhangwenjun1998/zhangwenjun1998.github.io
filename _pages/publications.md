@@ -41,7 +41,7 @@ H. Zhang, L. Jiang*, **W. Zhang**, and G. I. Webb. **[Dual-View Learning from Cr
 
 <h2>2024</h2>
 
-**W. Zhang**, L. Jiang*, Z. Chen, and C. Li. **[FNNWV: Farthest-Nearest Neighbor-based Weighted Voting for Class-Imbalanced Crowdsourcing](https://link.springer.com/article/10.1007/s11432-023-3854-7).**. Science China Information Sciences, 2024, 67(10): 202102. (CCF-A)  
+**W. Zhang**, L. Jiang*, Z. Chen, and C. Li. **[FNNWV: Farthest-Nearest Neighbor-based Weighted Voting for Class-Imbalanced Crowdsourcing](https://link.springer.com/article/10.1007/s11432-023-3854-7).** Science China Information Sciences, 2024, 67(10): 202102. (CCF-A)  
 
 **W. Zhang**, L. Jiang*, and C. Li. **[KFNN: K-Free Nearest Neighbor For Crowdsourcing](https://papers.nips.cc/paper_files/paper/2024/hash/d354fcb1ce9b10580b1e14a529e8bf6f-Abstract-Conference.html).** In: Proceedings of the 38th Annual Conference on Neural Information Processing Systems, NeurIPS 2024, Advances in Neural Information Processing Systems 37: 116493-116512. (CCF-A)  
 
@@ -78,3 +78,11 @@ H. Zhang, L. Jiang*, **W. Zhang**, and C. Li. **[Multi-view Attribute Weighted N
 <h2>2021</h2>
 
 **张文钧**, 蒋良孝*, 张欢, 陈龙. **[一种双层贝叶斯模型: 随机森林朴素贝叶斯](https://crad.ict.ac.cn/cn/article/doi/10.7544/issn1000-1239.2021.20200521).** 计算机研究与发展, 2021, 58(9): 2040-2051.（CCF-A中文期刊）
+
+<h2>发明专利</h2>
+
+朱抗、蒋良孝*、**张文钧**等，一种基于加权相对密度的众包标记噪声过滤方法，专利号：ZL202210432916.9，授权公告日：2025-5-23   
+
+蒋良孝*、李娇、**张文钧**，一种众包标记真值推理方法、设备及存储设备，专利号：ZL202310386915.X，授权公告日：2025-4-25   
+
+蒋良孝*、**张文钧**、张欢、李超群，一种基于随机森林的伯努利朴素贝叶斯文本分类方法，专利号：ZL202010125450.9，授权公告日：2023-4-7   
